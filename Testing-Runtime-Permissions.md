@@ -1,4 +1,4 @@
-# Testing Runtime Permissions
+**Warning: The library is highly experimental. So, it may fail with more advanced test cases.**
 
 **Permissive Testing** library provides an easy way to overcome
 problem of handling Runtime Permissions in UI tests. It allows to fully test
