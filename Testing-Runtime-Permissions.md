@@ -51,7 +51,7 @@ This rule is mandatory for the library to work, because it makes sure that the A
 ### Example 1
 Writing a test case with all permissions granted.
 
-By default the `PermissiveTestRule` deny all permissions. This behavior can be changed
+By default the `PermissiveTestRule` denies all permissions. This behavior can be changed
 by chaining `granted(String permission)` methods or using `grantedAll()` to grant all permissions
 that were declared in the Android Manifest.
 ```java
